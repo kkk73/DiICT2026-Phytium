@@ -1,0 +1,3 @@
+CSV_COMPARE PASS
+samples=96 exact_matches=96 exact_ratio=1.000000
+max_abs_error=0 mae=0 rmse=0 snr_db=inf

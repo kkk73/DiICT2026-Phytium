@@ -1,0 +1,3 @@
+square 1200 4 64
+filter avg9
+start

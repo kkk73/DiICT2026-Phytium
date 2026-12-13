@@ -1,0 +1,1149 @@
+{
+  "Dma": [
+    "src/performance/soc/WideTypes.sv",
+    "src/performance/dma/DmaTypes.sv",
+    "src/common/DmaBuffer.sv",
+    "src/performance/dma/DmaAxiMaster.sv",
+    "src/performance/dma/DmaMemoryPipeline.sv",
+    "src/performance/dma/DmaCsrBus.sv",
+    "src/performance/dma/DmaFirPipeline.sv",
+    "src/performance/dma/DmaPerfCounter.sv",
+    "src/performance/dma/DmaRegisters.sv",
+    "src/performance/dma/DmaMonitor.sv",
+    "src/performance/dma/DmaWideCopy.sv",
+    "src/performance/dma/DmaController.sv"
+  ],
+  "Fir": [
+    "src/common/ReadyValidFifo.sv",
+    "src/performance/fir/FirPerfCounter.sv",
+    "src/performance/fir/parallel/FirCoefficientStore.sv",
+    "src/performance/fir/parallel/FirDotPipe.sv",
+    "src/performance/fir/parallel/FirParallel.sv",
+    "src/performance/fir/FirScalar.sv",
+    "src/performance/fir/FirEndpoint.sv"
+  ],
+  "Uart": [
+    "src/common/ReadyValidFifo.sv",
+    "src/performance/uart/UartTx.sv",
+    "src/performance/uart/UartRx.sv",
+    "src/performance/uart/Uart.sv"
+  ],
+  "Soc": [
+    "src/performance/soc/WideTypes.sv",
+    "src/performance/soc/AxiTypes.sv",
+    "src/performance/soc/WideMemoryBus.sv",
+    "src/performance/soc/WideDataMemory.sv",
+    "src/performance/fpga/SramStorage.sv",
+    "src/performance/soc/AxiDataMemory.sv",
+    "src/performance/soc/AsyncFifo.sv",
+    "src/performance/soc/AxiAsyncBridge.sv",
+    "src/performance/soc/AxiBus.sv",
+    "src/performance/soc/CpuMemoryBus.sv",
+    "src/common/ReadyValidFifo.sv",
+    "src/performance/fir/FirPerfCounter.sv",
+    "src/performance/fir/parallel/FirCoefficientStore.sv",
+    "src/performance/fir/parallel/FirDotPipe.sv",
+    "src/performance/fir/parallel/FirParallel.sv",
+    "src/performance/fir/FirScalar.sv",
+    "src/performance/fir/FirEndpoint.sv",
+    "src/performance/dma/DmaTypes.sv",
+    "src/common/DmaBuffer.sv",
+    "src/performance/dma/DmaAxiMaster.sv",
+    "src/performance/dma/DmaMemoryPipeline.sv",
+    "src/performance/dma/DmaCsrBus.sv",
+    "src/performance/dma/DmaFirPipeline.sv",
+    "src/performance/dma/DmaPerfCounter.sv",
+    "src/performance/dma/DmaRegisters.sv",
+    "src/performance/dma/DmaMonitor.sv",
+    "src/performance/dma/DmaWideCopy.sv",
+    "src/performance/dma/DmaController.sv",
+    "src/performance/uart/UartTx.sv",
+    "src/performance/uart/UartRx.sv",
+    "src/performance/uart/Uart.sv",
+    "src/soc/AxiCrossbar.sv",
+    "src/soc/AxiApbBridge.sv",
+    "src/soc/ApbDecoder.sv",
+    "src/soc/AxiRom.sv",
+    "src/soc/AxiSram.sv",
+    "src/soc/AxiErrorSlave.sv",
+    "src/soc/SocSystem.sv"
+  ],
+  "Cpu": [
+    "src/performance/soc/WideTypes.sv",
+    "src/performance/soc/AxiTypes.sv",
+    "src/performance/soc/WideMemoryBus.sv",
+    "src/performance/soc/WideDataMemory.sv",
+    "src/performance/fpga/SramStorage.sv",
+    "src/performance/soc/AxiDataMemory.sv",
+    "src/performance/soc/AsyncFifo.sv",
+    "src/performance/soc/AxiAsyncBridge.sv",
+    "src/performance/soc/AxiBus.sv",
+    "src/performance/soc/CpuMemoryBus.sv",
+    "src/core/m0_designstart/core/cortexm0ds/cortexm0ds_logic.v",
+    "src/core/AhbAxiBridge.sv",
+    "src/core/CpuMonitor.sv",
+    "src/core/CpuSystem.sv",
+    "src/common/ReadyValidFifo.sv",
+    "src/performance/fir/FirPerfCounter.sv",
+    "src/performance/fir/parallel/FirCoefficientStore.sv",
+    "src/performance/fir/parallel/FirDotPipe.sv",
+    "src/performance/fir/parallel/FirParallel.sv",
+    "src/performance/fir/FirScalar.sv",
+    "src/performance/fir/FirEndpoint.sv",
+    "src/performance/dma/DmaTypes.sv",
+    "src/common/DmaBuffer.sv",
+    "src/performance/dma/DmaAxiMaster.sv",
+    "src/performance/dma/DmaMemoryPipeline.sv",
+    "src/performance/dma/DmaCsrBus.sv",
+    "src/performance/dma/DmaFirPipeline.sv",
+    "src/performance/dma/DmaPerfCounter.sv",
+    "src/performance/dma/DmaRegisters.sv",
+    "src/performance/dma/DmaMonitor.sv",
+    "src/performance/dma/DmaWideCopy.sv",
+    "src/performance/dma/DmaController.sv",
+    "src/performance/uart/UartTx.sv",
+    "src/performance/uart/UartRx.sv",
+    "src/performance/uart/Uart.sv",
+    "src/soc/AxiCrossbar.sv",
+    "src/soc/AxiApbBridge.sv",
+    "src/soc/ApbDecoder.sv",
+    "src/soc/AxiRom.sv",
+    "src/soc/AxiSram.sv",
+    "src/soc/AxiErrorSlave.sv",
+    "src/soc/SocSystem.sv"
+  ],
+  "Ffa": [
+    "src/performance/fir/FirFfa2.sv"
+  ],
+  "Fifo": [
+    "src/common/ReadyValidFifo.sv"
+  ],
+  "Buffer": [
+    "src/common/DmaBuffer.sv"
+  ],
+  "DmaCounter": [
+    "src/performance/dma/DmaPerfCounter.sv"
+  ],
+  "DmaMonitor": [
+    "src/performance/dma/DmaPerfCounter.sv",
+    "src/performance/dma/DmaMonitor.sv"
+  ],
+  "FirCounter": [
+    "src/performance/fir/FirPerfCounter.sv"
+  ],
+  "Crossbar": [
+    "src/soc/AxiCrossbar.sv"
+  ],
+  "ApbBridge": [
+    "src/soc/AxiApbBridge.sv"
+  ],
+  "ApbDecoder": [
+    "src/soc/ApbDecoder.sv"
+  ],
+  "Sram": [
+    "src/soc/AxiSram.sv"
+  ],
+  "ErrorSlave": [
+    "src/soc/AxiErrorSlave.sv"
+  ],
+  "AhbBridge": [
+    "src/core/AhbAxiBridge.sv"
+  ],
+  "CpuMonitor": [
+    "src/core/CpuMonitor.sv"
+  ],
+  "DdrAdapter": [
+    "src/performance/fpga/DdrAdapter.sv"
+  ],
+  "Lint": {
+    "DmaController": "Dma",
+    "FirEndpoint": "Fir",
+    "Uart": "Uart",
+    "AxiCrossbar": "Crossbar",
+    "AxiApbBridge": "ApbBridge",
+    "ApbDecoder": "ApbDecoder",
+    "AxiSram": "Sram",
+    "AxiErrorSlave": "ErrorSlave",
+    "AhbAxiBridge": "AhbBridge",
+    "CpuMonitor": "CpuMonitor",
+    "DdrAdapter": "DdrAdapter",
+    "SocSystem": "Soc",
+    "AxiAsyncBridge": "Cdc",
+    "AxiDataMemory": "DataMemory"
+  },
+  "Tests": {
+    "Dma": {
+      "source": "tools/verify/unit/performance/TbDma.sv",
+      "top": "TbDma",
+      "group": "Dma",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "DmaCounter": {
+      "source": "tools/verify/unit/performance/TbDmaPerf.sv",
+      "top": "TbDmaPerf",
+      "group": "DmaCounter",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "TIMESCALEMOD",
+        "PROCASSINIT"
+      ]
+    },
+    "DmaMonitor": {
+      "source": "tools/verify/unit/performance/TbDmaMonitor.sv",
+      "top": "TbDmaMonitor",
+      "group": "DmaMonitor",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "TIMESCALEMOD",
+        "PROCASSINIT",
+        "SYNCASYNCNET"
+      ]
+    },
+    "Ffa": {
+      "source": "tools/verify/unit/performance/TbFirFfa2.sv",
+      "top": "TbFirFfa2",
+      "group": "Ffa",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "FirEndpoint": {
+      "source": "tools/verify/unit/performance/TbFirEndpoint.sv",
+      "top": "TbFirEndpoint",
+      "group": "Fir",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "FirCounter": {
+      "source": "tools/verify/unit/performance/TbFirPerf.sv",
+      "top": "TbFirPerf",
+      "group": "FirCounter",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "TIMESCALEMOD",
+        "PROCASSINIT"
+      ]
+    },
+    "Fifo": {
+      "source": "tools/verify/unit/performance/TbRvFifo.sv",
+      "top": "TbRvFifo",
+      "group": "Fifo",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "Buffer": {
+      "source": "tools/verify/unit/performance/TbDmaRam.sv",
+      "top": "TbDmaRam",
+      "group": "Buffer",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "Crossbar": {
+      "source": "tools/verify/unit/performance/TbAxi2x8.sv",
+      "top": "TbAxi2x8",
+      "group": "Crossbar",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "ApbBridge": {
+      "source": "tools/verify/unit/performance/TbApbBridge.sv",
+      "top": "TbApbBridge",
+      "group": "ApbBridge",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "ApbDecoder": {
+      "source": "tools/verify/unit/performance/TbApbSlot.sv",
+      "top": "TbApbSlot",
+      "group": "ApbDecoder",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "Sram": {
+      "source": "tools/verify/unit/performance/TbAxiSram.sv",
+      "top": "TbAxiSram",
+      "group": "Sram",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "ErrorSlave": {
+      "source": "tools/verify/unit/performance/TbAxiSlave.sv",
+      "top": "TbAxiSlave",
+      "group": "ErrorSlave",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "AhbBridge": {
+      "source": "tools/verify/unit/performance/TbAhbAxi.sv",
+      "top": "TbAhbAxi",
+      "group": "AhbBridge",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "TIMESCALEMOD",
+        "UNUSEDSIGNAL",
+        "DECLFILENAME",
+        "BLKSEQ",
+        "PROCASSINIT"
+      ]
+    },
+    "CpuMonitor": {
+      "source": "tools/verify/unit/performance/TbBusMonitor.sv",
+      "top": "TbBusMonitor",
+      "group": "CpuMonitor",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "TIMESCALEMOD",
+        "PROCASSINIT"
+      ]
+    },
+    "Uart": {
+      "source": "tools/verify/unit/performance/TbApbUart.sv",
+      "top": "TbApbUart",
+      "group": "Uart",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "Integration": {
+      "source": "tools/verify/integration/performance/TbIntegration.sv",
+      "top": "TbIntegration",
+      "group": "Soc",
+      "level": "integration",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "CpuSmoke": {
+      "source": "tools/verify/system/performance/TbCpuSystem.sv",
+      "top": "TbCpuSystem",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "COMBDLY",
+        "IMPLICIT",
+        "LATCH",
+        "TIMESCALEMOD",
+        "UNOPTFLAT",
+        "WIDTHEXPAND",
+        "WIDTHTRUNC",
+        "EOFNEWLINE",
+        "UNUSEDSIGNAL",
+        "UNUSEDPARAM",
+        "DECLFILENAME"
+      ]
+    },
+    "CpuUart": {
+      "source": "tools/verify/system/performance/TbCpuUart.sv",
+      "top": "TbCpuUart",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "COMBDLY",
+        "IMPLICIT",
+        "LATCH",
+        "TIMESCALEMOD",
+        "UNOPTFLAT",
+        "WIDTHEXPAND",
+        "WIDTHTRUNC",
+        "EOFNEWLINE",
+        "UNUSEDSIGNAL",
+        "UNUSEDPARAM",
+        "DECLFILENAME",
+        "BLKSEQ",
+        "PROCASSINIT"
+      ],
+      "parameters": {
+        "UartImage": "workspace/performance/firmware/firmware-uart.hex"
+      }
+    },
+    "CpuFir": {
+      "source": "tools/verify/system/performance/TbCpuFir.sv",
+      "top": "TbCpuFir",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "COMBDLY",
+        "IMPLICIT",
+        "LATCH",
+        "TIMESCALEMOD",
+        "UNOPTFLAT",
+        "WIDTHEXPAND",
+        "WIDTHTRUNC",
+        "EOFNEWLINE",
+        "UNUSEDSIGNAL",
+        "UNUSEDPARAM",
+        "DECLFILENAME",
+        "BLKSEQ",
+        "PROCASSINIT"
+      ],
+      "parameters": {
+        "FirImage": "workspace/performance/firmware/firmware-fir.hex"
+      }
+    },
+    "CpuDma": {
+      "source": "tools/verify/system/performance/TbCpuDma.sv",
+      "top": "TbCpuDma",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "COMBDLY",
+        "IMPLICIT",
+        "LATCH",
+        "TIMESCALEMOD",
+        "UNOPTFLAT",
+        "WIDTHEXPAND",
+        "WIDTHTRUNC",
+        "EOFNEWLINE",
+        "UNUSEDSIGNAL",
+        "UNUSEDPARAM",
+        "DECLFILENAME",
+        "BLKSEQ",
+        "PROCASSINIT"
+      ],
+      "parameters": {
+        "DmaImage": "workspace/performance/firmware/firmware-dma.hex"
+      }
+    },
+    "CpuIrq": {
+      "source": "tools/verify/system/performance/TbCpuIrq.sv",
+      "top": "TbCpuIrq",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "COMBDLY",
+        "IMPLICIT",
+        "LATCH",
+        "TIMESCALEMOD",
+        "UNOPTFLAT",
+        "WIDTHEXPAND",
+        "WIDTHTRUNC",
+        "EOFNEWLINE",
+        "UNUSEDSIGNAL",
+        "UNUSEDPARAM",
+        "DECLFILENAME",
+        "BLKSEQ",
+        "PROCASSINIT"
+      ],
+      "parameters": {
+        "IrqImage": "workspace/performance/firmware/firmware-irq.hex"
+      }
+    },
+    "CpuSmokeCdc": {
+      "source": "tools/verify/system/performance/TbCpuSystem.sv",
+      "top": "TbCpuSystem",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "COMBDLY",
+        "IMPLICIT",
+        "LATCH",
+        "TIMESCALEMOD",
+        "UNOPTFLAT",
+        "WIDTHEXPAND",
+        "WIDTHTRUNC",
+        "EOFNEWLINE",
+        "UNUSEDSIGNAL",
+        "UNUSEDPARAM",
+        "DECLFILENAME",
+        "SYNCASYNCNET"
+      ],
+      "parameters": {
+        "SplitClock": 1
+      }
+    },
+    "CpuDmaCdc": {
+      "source": "tools/verify/system/performance/TbCpuDma.sv",
+      "top": "TbCpuDma",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "COMBDLY",
+        "IMPLICIT",
+        "LATCH",
+        "TIMESCALEMOD",
+        "UNOPTFLAT",
+        "WIDTHEXPAND",
+        "WIDTHTRUNC",
+        "EOFNEWLINE",
+        "UNUSEDSIGNAL",
+        "UNUSEDPARAM",
+        "DECLFILENAME",
+        "BLKSEQ",
+        "PROCASSINIT",
+        "SYNCASYNCNET"
+      ],
+      "parameters": {
+        "DmaImage": "workspace/performance/firmware/firmware-dma.hex",
+        "SplitClock": 1
+      }
+    },
+    "CpuFirCdc": {
+      "source": "tools/verify/system/performance/TbCpuFir.sv",
+      "top": "TbCpuFir",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "COMBDLY",
+        "IMPLICIT",
+        "LATCH",
+        "TIMESCALEMOD",
+        "UNOPTFLAT",
+        "WIDTHEXPAND",
+        "WIDTHTRUNC",
+        "EOFNEWLINE",
+        "UNUSEDSIGNAL",
+        "UNUSEDPARAM",
+        "DECLFILENAME",
+        "BLKSEQ",
+        "PROCASSINIT",
+        "SYNCASYNCNET"
+      ],
+      "parameters": {
+        "FirImage": "workspace/performance/firmware/firmware-fir.hex",
+        "SplitClock": 1
+      }
+    },
+    "CpuIrqCdc": {
+      "source": "tools/verify/system/performance/TbCpuIrq.sv",
+      "top": "TbCpuIrq",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "COMBDLY",
+        "IMPLICIT",
+        "LATCH",
+        "TIMESCALEMOD",
+        "UNOPTFLAT",
+        "WIDTHEXPAND",
+        "WIDTHTRUNC",
+        "EOFNEWLINE",
+        "UNUSEDSIGNAL",
+        "UNUSEDPARAM",
+        "DECLFILENAME",
+        "BLKSEQ",
+        "PROCASSINIT",
+        "SYNCASYNCNET"
+      ],
+      "parameters": {
+        "IrqImage": "workspace/performance/firmware/firmware-irq.hex",
+        "SplitClock": 1
+      }
+    },
+    "CpuUartCdc": {
+      "source": "tools/verify/system/performance/TbCpuUart.sv",
+      "top": "TbCpuUart",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "COMBDLY",
+        "IMPLICIT",
+        "LATCH",
+        "TIMESCALEMOD",
+        "UNOPTFLAT",
+        "WIDTHEXPAND",
+        "WIDTHTRUNC",
+        "EOFNEWLINE",
+        "UNUSEDSIGNAL",
+        "UNUSEDPARAM",
+        "DECLFILENAME",
+        "BLKSEQ",
+        "PROCASSINIT",
+        "SYNCASYNCNET"
+      ],
+      "parameters": {
+        "UartImage": "workspace/performance/firmware/firmware-uart.hex",
+        "SplitClock": 1
+      }
+    },
+    "AxiCdc": {
+      "source": "tools/verify/unit/performance/TbAxiAsyncBridge.sv",
+      "top": "TbAxiAsyncBridge",
+      "group": "Cdc",
+      "level": "unit",
+      "pass_markers": [
+        "CDC PASS"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET",
+        "ZERODLY"
+      ]
+    },
+    "IntegrationCdc": {
+      "source": "tools/verify/integration/performance/TbIntegration.sv",
+      "top": "TbIntegration",
+      "group": "Soc",
+      "level": "integration",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "SYNCASYNCNET"
+      ],
+      "parameters": {
+        "SplitClock": 1
+      }
+    },
+    "CrossbarFast": {
+      "source": "tools/verify/unit/performance/TbAxi2x8.sv",
+      "top": "TbAxi2x8",
+      "group": "Crossbar",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [],
+      "parameters": {
+        "FastAddressCheck": 1
+      }
+    },
+    "ApbFast": {
+      "source": "tools/verify/unit/performance/TbApbBridge.sv",
+      "top": "TbApbBridge",
+      "group": "ApbBridge",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [],
+      "parameters": {
+        "FastAddressCheck": 1
+      }
+    },
+    "DataMemory": {
+      "source": "tools/verify/unit/performance/TbDataMemory.sv",
+      "top": "TbDataMemory",
+      "group": "DataMemory",
+      "level": "unit",
+      "pass_markers": [
+        "BRAM_MEMORY PASS"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "BramFir": {
+      "source": "tools/verify/system/performance/TbBramFir.sv",
+      "top": "TbBramFir",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "BoardImage": "workspace/performance/firmware/firmware-board-bram.hex",
+        "Samples": 64,
+        "Quiet": 0,
+        "DataBytes": 16384,
+        "DataClockHz": 112500000,
+        "WideDataBits": 128
+      },
+      "pass_markers": [
+        "BRAM FIR SYSTEM PASS"
+      ],
+      "warnings": [
+        "BLKSEQ"
+      ],
+      "arguments": [
+        "+CAPTURE={ROOT}/workspace/performance/verification/BramFirUart.txt"
+      ],
+      "transaction": "tools/verify/transactions/square_avg9_smoke.txn"
+    },
+    "BramPerf": {
+      "source": "tools/verify/system/performance/TbBramFir.sv",
+      "top": "TbBramFir",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "BoardImage": "workspace/performance/firmware/firmware-board-bram.hex",
+        "Samples": 1024,
+        "Quiet": 1,
+        "DataBytes": 16384,
+        "DataClockHz": 112500000,
+        "WideDataBits": 128
+      },
+      "pass_markers": [
+        "BRAM FIR SYSTEM PASS"
+      ],
+      "warnings": [
+        "BLKSEQ"
+      ],
+      "arguments": [
+        "+CAPTURE={ROOT}/workspace/performance/verification/BramPerfUart.txt"
+      ],
+      "transaction": "tools/verify/transactions/square_avg9_bram_quiet.txn"
+    },
+    "IntegrationBram": {
+      "source": "tools/verify/integration/performance/TbIntegration.sv",
+      "top": "TbIntegration",
+      "group": "Soc",
+      "level": "integration",
+      "pass_markers": [
+        "BRAM INTEGRATION PASS"
+      ],
+      "warnings": [
+        "SYNCASYNCNET"
+      ],
+      "parameters": {
+        "SplitClock": 1,
+        "UseDataMemory": 1,
+        "DataBytes": 16384,
+        "DataClockHz": 112500000
+      }
+    },
+    "BramRepeat": {
+      "source": "tools/verify/system/performance/TbBramFir.sv",
+      "top": "TbBramFir",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "BoardImage": "workspace/performance/firmware/firmware-board-bram.hex",
+        "Samples": 64,
+        "Quiet": 1,
+        "DataBytes": 16384,
+        "DataClockHz": 112500000,
+        "Repeats": 2,
+        "WideDataBits": 128
+      },
+      "pass_markers": [
+        "BRAM FIR SYSTEM PASS"
+      ],
+      "warnings": [
+        "BLKSEQ"
+      ],
+      "arguments": [
+        "+CAPTURE={ROOT}/workspace/performance/verification/BramRepeatUart.txt"
+      ]
+    },
+    "IntegrationWide64": {
+      "source": "tools/verify/integration/performance/TbIntegration.sv",
+      "top": "TbIntegration",
+      "group": "Soc",
+      "level": "integration",
+      "pass_markers": [
+        "BRAM INTEGRATION PASS"
+      ],
+      "warnings": [
+        "SYNCASYNCNET"
+      ],
+      "parameters": {
+        "SplitClock": 1,
+        "UseDataMemory": 1,
+        "DataBytes": 16384,
+        "DataClockHz": 112500000,
+        "WideDataBits": 64
+      }
+    },
+    "IntegrationWide128": {
+      "source": "tools/verify/integration/performance/TbIntegration.sv",
+      "top": "TbIntegration",
+      "group": "Soc",
+      "level": "integration",
+      "pass_markers": [
+        "BRAM INTEGRATION PASS"
+      ],
+      "warnings": [
+        "SYNCASYNCNET"
+      ],
+      "parameters": {
+        "SplitClock": 1,
+        "UseDataMemory": 1,
+        "DataBytes": 16384,
+        "DataClockHz": 112500000,
+        "WideDataBits": 128
+      }
+    },
+    "CpuBandwidth64": {
+      "source": "tools/verify/system/performance/TbCpuBandwidth.sv",
+      "top": "TbCpuBandwidth",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS Cortex-M0 C wide copy"
+      ],
+      "parameters": {
+        "WideDataBits": 64,
+        "DataClockHz": 112500000
+      }
+    },
+    "CpuBandwidth128": {
+      "source": "tools/verify/system/performance/TbCpuBandwidth.sv",
+      "top": "TbCpuBandwidth",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS Cortex-M0 C wide copy"
+      ],
+      "parameters": {
+        "WideDataBits": 128,
+        "DataClockHz": 112500000
+      }
+    },
+    "WideMemory64": {
+      "source": "tools/verify/unit/performance/TbWideMemory.sv",
+      "top": "TbWideMemory",
+      "group": "WideMemory",
+      "level": "unit",
+      "pass_markers": [
+        "PASS WideMemory"
+      ],
+      "parameters": {
+        "DataBits": 64
+      }
+    },
+    "WideMemory128": {
+      "source": "tools/verify/unit/performance/TbWideMemory.sv",
+      "top": "TbWideMemory",
+      "group": "WideMemory",
+      "level": "unit",
+      "pass_markers": [
+        "PASS WideMemory"
+      ],
+      "parameters": {
+        "DataBits": 128
+      }
+    },
+    "BramCopy": {
+      "source": "tools/verify/system/performance/TbBramFir.sv",
+      "top": "TbBramFir",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "BoardImage": "workspace/performance/firmware/firmware-board-bram.hex",
+        "Samples": 64,
+        "Quiet": 1,
+        "DataBytes": 16384,
+        "DataClockHz": 112500000,
+        "Repeats": 2,
+        "WideDataBits": 128,
+        "CopyOnly": 1,
+        "CopyBytes": 4096
+      },
+      "pass_markers": [
+        "BRAM FIR SYSTEM PASS"
+      ],
+      "warnings": [
+        "BLKSEQ"
+      ],
+      "arguments": [
+        "+CAPTURE={ROOT}/workspace/performance/verification/BramCopyUart.txt"
+      ]
+    },
+    "Ffa3": {
+      "source": "tools/verify/unit/performance/TbFirParallel.sv",
+      "top": "TbFirParallel",
+      "group": "Parallel",
+      "level": "unit",
+      "parameters": {
+        "Lanes": 3
+      },
+      "pass_markers": [
+        "PARALLEL_FIR PASS lanes=3"
+      ]
+    },
+    "Ffa4": {
+      "source": "tools/verify/unit/performance/TbFirParallel.sv",
+      "top": "TbFirParallel",
+      "group": "Parallel",
+      "level": "unit",
+      "parameters": {
+        "Lanes": 4
+      },
+      "pass_markers": [
+        "PARALLEL_FIR PASS lanes=4"
+      ]
+    },
+    "Ffa3Balanced": {
+      "source": "tools/verify/unit/performance/TbFirParallel.sv",
+      "top": "TbFirParallel",
+      "group": "Parallel",
+      "level": "unit",
+      "parameters": {
+        "Lanes": 3,
+        "DspFirst": 1
+      },
+      "pass_markers": [
+        "PARALLEL_FIR PASS lanes=3"
+      ]
+    },
+    "Ffa4Balanced": {
+      "source": "tools/verify/unit/performance/TbFirParallel.sv",
+      "top": "TbFirParallel",
+      "group": "Parallel",
+      "level": "unit",
+      "parameters": {
+        "Lanes": 4,
+        "DspFirst": 1
+      },
+      "pass_markers": [
+        "PARALLEL_FIR PASS lanes=4"
+      ]
+    },
+    "FirScalar": {
+      "source": "tools/verify/unit/performance/TbFirScalar.sv",
+      "top": "TbFirScalar",
+      "group": "Fir",
+      "level": "unit",
+      "warnings": [],
+      "pass_markers": [
+        "SCALAR_TRIPLE PASS"
+      ]
+    },
+    "BramOrder82": {
+      "source": "tools/verify/system/performance/TbBramFir.sv",
+      "top": "TbBramFir",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "BoardImage": "workspace/performance/firmware/firmware-board-bram.hex",
+        "Samples": 256,
+        "Quiet": 1,
+        "DataBytes": 16384,
+        "DataClockHz": 112500000,
+        "WideDataBits": 128,
+        "AverageLength": 82
+      },
+      "pass_markers": [
+        "BRAM FIR SYSTEM PASS"
+      ],
+      "warnings": [
+        "BLKSEQ"
+      ],
+      "arguments": [
+        "+CAPTURE={ROOT}/workspace/performance/verification/BramOrder82Uart.txt"
+      ],
+      "transaction": "tools/verify/transactions/square_avg82.txn"
+    }
+  },
+  "Cdc": [
+    "src/performance/soc/AxiTypes.sv",
+    "src/performance/soc/AsyncFifo.sv",
+    "src/performance/soc/AxiAsyncBridge.sv",
+    "src/performance/soc/AxiBus.sv",
+    "src/performance/soc/CpuMemoryBus.sv",
+    "src/soc/AxiCrossbar.sv",
+    "src/soc/AxiRom.sv",
+    "src/soc/AxiSram.sv",
+    "src/soc/AxiErrorSlave.sv"
+  ],
+  "DataMemory": [
+    "src/performance/soc/AxiTypes.sv",
+    "src/performance/fpga/SramStorage.sv",
+    "src/performance/soc/AxiDataMemory.sv"
+  ],
+  "ReferenceTests": {
+    "DdrAdapter": {
+      "source": "tools/verify/unit/performance/TbDdr3Adapter.sv",
+      "top": "TbDdr3Adapter",
+      "group": "DdrAdapter",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "DdrFast": {
+      "source": "tools/verify/unit/performance/TbDdr3Adapter.sv",
+      "top": "TbDdr3Adapter",
+      "group": "DdrAdapter",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [],
+      "parameters": {
+        "FastAddressCheck": 1
+      }
+    },
+    "DdrFir": {
+      "source": "tools/verify/system/performance/TbDdrFir.sv",
+      "top": "TbDdrFir",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "COMBDLY",
+        "IMPLICIT",
+        "LATCH",
+        "TIMESCALEMOD",
+        "UNOPTFLAT",
+        "WIDTHEXPAND",
+        "WIDTHTRUNC",
+        "EOFNEWLINE",
+        "UNUSEDSIGNAL",
+        "UNUSEDPARAM",
+        "DECLFILENAME",
+        "BLKSEQ",
+        "PROCASSINIT"
+      ],
+      "parameters": {
+        "DdrImage": "workspace/performance/firmware/firmware-board-ddr.hex"
+      },
+      "arguments": [
+        "+TXN_FILE={ROOT}/tools/verify/transactions/square_avg9_smoke.txn",
+        "+UART_CAPTURE={ROOT}/workspace/performance/verification/sim_uart_capture.log"
+      ]
+    },
+    "DdrFirCdc": {
+      "source": "tools/verify/system/performance/TbDdrFir.sv",
+      "top": "TbDdrFir",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "COMBDLY",
+        "IMPLICIT",
+        "LATCH",
+        "TIMESCALEMOD",
+        "UNOPTFLAT",
+        "WIDTHEXPAND",
+        "WIDTHTRUNC",
+        "EOFNEWLINE",
+        "UNUSEDSIGNAL",
+        "UNUSEDPARAM",
+        "DECLFILENAME",
+        "BLKSEQ",
+        "PROCASSINIT",
+        "SYNCASYNCNET"
+      ],
+      "parameters": {
+        "DdrImage": "workspace/performance/firmware/firmware-board-ddr-100.hex",
+        "SplitClock": 1
+      },
+      "arguments": [
+        "+TXN_FILE={ROOT}/tools/verify/transactions/square_avg9_smoke.txn",
+        "+UART_CAPTURE={ROOT}/workspace/performance/verification/sim_uart_capture.log"
+      ]
+    }
+  },
+  "WideMemory": [
+    "src/performance/soc/WideTypes.sv",
+    "src/performance/soc/WideDataMemory.sv"
+  ],
+  "Parallel": [
+    "src/performance/fir/parallel/FirCoefficientStore.sv",
+    "src/performance/fir/parallel/FirDotPipe.sv",
+    "src/performance/fir/parallel/FirParallel.sv"
+  ],
+  "ParallelTiming": [
+    "src/performance/fir/parallel/FirCoefficientStore.sv",
+    "src/performance/fir/FirFfa2.sv",
+    "src/performance/fir/parallel/FirDotPipe.sv",
+    "src/performance/fir/parallel/FirParallel.sv",
+    "src/performance/fir/parallel/FirParallelTiming.sv"
+  ]
+}

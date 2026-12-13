@@ -1,0 +1,1532 @@
+{
+  "Dma": [
+    "src/application/dma/DmaTypes.sv",
+    "src/common/DmaBuffer.sv",
+    "src/application/dma/DmaBusMux.sv",
+    "src/application/dma/DmaAxiMaster.sv",
+    "src/application/dma/DmaMemoryPipeline.sv",
+    "src/application/dma/DmaCsrBus.sv",
+    "src/application/dma/DmaController.sv"
+  ],
+  "Uart": [
+    "src/common/ReadyValidFifo.sv",
+    "src/application/uart/UartTx.sv",
+    "src/application/uart/UartRx.sv",
+    "src/application/uart/Uart.sv"
+  ],
+  "Soc": [
+    "src/application/boot/AppProgramMemory.sv",
+    "src/application/boot/ProgramStore.sv",
+    "src/application/sd/SdSpi.sv",
+    "src/application/adc/AdcReader.sv",
+    "src/application/control/AppRegisters.sv",
+    "src/application/control/AxiRegisterBus.sv",
+    "src/application/network/FrameFifo.sv",
+    "src/application/network/NetworkConfig.sv",
+    "src/application/network/UdpTransmitter.sv",
+    "src/application/network/NetConsole.sv",
+    "src/application/network/UdpReceiver.sv",
+    "src/application/network/NetCommand.sv",
+    "src/application/stream/ApplicationStream.sv",
+    "src/application/fir/FirMath.sv",
+    "src/application/fir/FirMemory.sv",
+    "src/application/fir/FirBuffer.sv",
+    "src/application/fir/FirSegment.sv",
+    "src/application/fir/FirSum.sv",
+    "src/application/fir/FirQuantize.sv",
+    "src/application/fir/FirPool.sv",
+    "src/application/fir/FirScheduler.sv",
+    "src/common/ReadyValidFifo.sv",
+    "src/application/dma/DmaTypes.sv",
+    "src/common/DmaBuffer.sv",
+    "src/application/dma/DmaBusMux.sv",
+    "src/application/dma/DmaAxiMaster.sv",
+    "src/application/dma/DmaMemoryPipeline.sv",
+    "src/application/dma/DmaCsrBus.sv",
+    "src/application/dma/DmaController.sv",
+    "src/application/uart/UartTx.sv",
+    "src/application/uart/UartRx.sv",
+    "src/application/uart/Uart.sv",
+    "src/soc/AxiCrossbar.sv",
+    "src/soc/AxiApbBridge.sv",
+    "src/soc/ApbDecoder.sv",
+    "src/soc/AxiRom.sv",
+    "src/soc/AxiSram.sv",
+    "src/soc/AxiErrorSlave.sv",
+    "src/application/soc/SocSystem.sv"
+  ],
+  "Cpu": [
+    "src/application/boot/AppProgramMemory.sv",
+    "src/application/boot/ProgramStore.sv",
+    "src/application/sd/SdSpi.sv",
+    "src/application/adc/AdcReader.sv",
+    "src/application/control/AppRegisters.sv",
+    "src/application/control/AxiRegisterBus.sv",
+    "src/application/network/FrameFifo.sv",
+    "src/application/network/NetworkConfig.sv",
+    "src/application/network/UdpTransmitter.sv",
+    "src/application/network/NetConsole.sv",
+    "src/application/network/UdpReceiver.sv",
+    "src/application/network/NetCommand.sv",
+    "src/application/stream/ApplicationStream.sv",
+    "src/application/fir/FirMath.sv",
+    "src/application/fir/FirMemory.sv",
+    "src/application/fir/FirBuffer.sv",
+    "src/application/fir/FirSegment.sv",
+    "src/application/fir/FirSum.sv",
+    "src/application/fir/FirQuantize.sv",
+    "src/application/fir/FirPool.sv",
+    "src/application/fir/FirScheduler.sv",
+    "src/core/m0_designstart/core/cortexm0ds/cortexm0ds_logic.v",
+    "src/core/AhbAxiBridge.sv",
+    "src/core/CpuMonitor.sv",
+    "src/application/core/CpuSystem.sv",
+    "src/common/ReadyValidFifo.sv",
+    "src/application/dma/DmaTypes.sv",
+    "src/common/DmaBuffer.sv",
+    "src/application/dma/DmaBusMux.sv",
+    "src/application/dma/DmaAxiMaster.sv",
+    "src/application/dma/DmaMemoryPipeline.sv",
+    "src/application/dma/DmaCsrBus.sv",
+    "src/application/dma/DmaController.sv",
+    "src/application/uart/UartTx.sv",
+    "src/application/uart/UartRx.sv",
+    "src/application/uart/Uart.sv",
+    "src/soc/AxiCrossbar.sv",
+    "src/soc/AxiApbBridge.sv",
+    "src/soc/ApbDecoder.sv",
+    "src/soc/AxiRom.sv",
+    "src/soc/AxiSram.sv",
+    "src/soc/AxiErrorSlave.sv",
+    "src/application/soc/SocSystem.sv"
+  ],
+  "Fifo": [
+    "src/common/ReadyValidFifo.sv"
+  ],
+  "Buffer": [
+    "src/common/DmaBuffer.sv"
+  ],
+  "Crossbar": [
+    "src/soc/AxiCrossbar.sv"
+  ],
+  "ApbBridge": [
+    "src/soc/AxiApbBridge.sv"
+  ],
+  "ApbDecoder": [
+    "src/soc/ApbDecoder.sv"
+  ],
+  "Sram": [
+    "src/soc/AxiSram.sv"
+  ],
+  "ErrorSlave": [
+    "src/soc/AxiErrorSlave.sv"
+  ],
+  "AhbBridge": [
+    "src/core/AhbAxiBridge.sv"
+  ],
+  "CpuMonitor": [
+    "src/core/CpuMonitor.sv"
+  ],
+  "Lint": {
+    "DmaController": "Dma",
+    "Uart": "Uart",
+    "AxiCrossbar": "Crossbar",
+    "AxiApbBridge": "ApbBridge",
+    "ApbDecoder": "ApbDecoder",
+    "AxiSram": "Sram",
+    "AxiErrorSlave": "ErrorSlave",
+    "AhbAxiBridge": "AhbBridge",
+    "CpuMonitor": "CpuMonitor",
+    "SocSystem": "Soc",
+    "FirUnit": "FirUnit",
+    "FirSum": "FirSum",
+    "FirQuantize": "FirQuantize",
+    "FirManual": "FirManual",
+    "FirMath": "FirMath",
+    "FirPool": "FirPool",
+    "FirScheduler": "FirScheduler",
+    "AdcReader": "AdcReader",
+    "AxiRegisterBus": "AxiRegisterBus",
+    "AppRegisters": "AppRegisters",
+    "FrameFifo": "FrameFifo",
+    "NetworkConfig": "NetworkConfig",
+    "UdpTransmitter": "UdpTransmitter",
+    "ApplicationStream": "ApplicationStream",
+    "RgmiiTransmitter": "RgmiiTransmitter",
+    "NetConsole": "NetConsole",
+    "SdSpi": "SdSpi",
+    "AppProgramMemory": "AppProgramMemory",
+    "UdpReceiver": "UdpReceiver",
+    "NetCommand": "NetCommand",
+    "RgmiiReceiver": "RgmiiReceiver",
+    "FirMemory": "FirMemory",
+    "FirBuffer": "FirBuffer",
+    "FirSegment": "FirSegment"
+  },
+  "Tests": {
+    "Dma": {
+      "source": "tools/verify/unit/application/TbDma.sv",
+      "top": "TbDma",
+      "group": "Dma",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [],
+      "includes": [
+        "tools/verify/unit/application/DmaModels.svh",
+        "tools/verify/unit/application/DmaMemoryCases.svh",
+        "tools/verify/unit/application/DmaProfileCases.svh"
+      ]
+    },
+    "Fifo": {
+      "source": "tools/verify/unit/performance/TbRvFifo.sv",
+      "top": "TbRvFifo",
+      "group": "Fifo",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "Buffer": {
+      "source": "tools/verify/unit/performance/TbDmaRam.sv",
+      "top": "TbDmaRam",
+      "group": "Buffer",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "Crossbar": {
+      "source": "tools/verify/unit/performance/TbAxi2x8.sv",
+      "top": "TbAxi2x8",
+      "group": "Crossbar",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "ApbBridge": {
+      "source": "tools/verify/unit/performance/TbApbBridge.sv",
+      "top": "TbApbBridge",
+      "group": "ApbBridge",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "ApbDecoder": {
+      "source": "tools/verify/unit/performance/TbApbSlot.sv",
+      "top": "TbApbSlot",
+      "group": "ApbDecoder",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "Sram": {
+      "source": "tools/verify/unit/performance/TbAxiSram.sv",
+      "top": "TbAxiSram",
+      "group": "Sram",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "ErrorSlave": {
+      "source": "tools/verify/unit/performance/TbAxiSlave.sv",
+      "top": "TbAxiSlave",
+      "group": "ErrorSlave",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "AhbBridge": {
+      "source": "tools/verify/unit/performance/TbAhbAxi.sv",
+      "top": "TbAhbAxi",
+      "group": "AhbBridge",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "TIMESCALEMOD",
+        "UNUSEDSIGNAL",
+        "DECLFILENAME",
+        "BLKSEQ",
+        "PROCASSINIT"
+      ]
+    },
+    "CpuMonitor": {
+      "source": "tools/verify/unit/performance/TbBusMonitor.sv",
+      "top": "TbBusMonitor",
+      "group": "CpuMonitor",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "TIMESCALEMOD",
+        "PROCASSINIT"
+      ]
+    },
+    "Uart": {
+      "source": "tools/verify/unit/performance/TbApbUart.sv",
+      "top": "TbApbUart",
+      "group": "Uart",
+      "level": "unit",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": []
+    },
+    "Integration": {
+      "source": "tools/verify/integration/application/TbIntegration.sv",
+      "top": "TbIntegration",
+      "group": "Soc",
+      "level": "integration",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "PINCONNECTEMPTY"
+      ]
+    },
+    "CpuSmoke": {
+      "source": "tools/verify/system/application/TbCpuSystem.sv",
+      "top": "TbCpuSystem",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "COMBDLY",
+        "IMPLICIT",
+        "LATCH",
+        "TIMESCALEMOD",
+        "UNOPTFLAT",
+        "WIDTHEXPAND",
+        "WIDTHTRUNC",
+        "EOFNEWLINE",
+        "UNUSEDSIGNAL",
+        "UNUSEDPARAM",
+        "DECLFILENAME",
+        "PINCONNECTEMPTY"
+      ]
+    },
+    "CpuUart": {
+      "source": "tools/verify/system/application/TbCpuUart.sv",
+      "top": "TbCpuUart",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "COMBDLY",
+        "IMPLICIT",
+        "LATCH",
+        "TIMESCALEMOD",
+        "UNOPTFLAT",
+        "WIDTHEXPAND",
+        "WIDTHTRUNC",
+        "EOFNEWLINE",
+        "UNUSEDSIGNAL",
+        "UNUSEDPARAM",
+        "DECLFILENAME",
+        "BLKSEQ",
+        "PROCASSINIT",
+        "PINCONNECTEMPTY"
+      ],
+      "parameters": {
+        "UartImage": "workspace/application/firmware/Uart.hex"
+      }
+    },
+    "CpuDma": {
+      "source": "tools/verify/system/application/TbCpuDma.sv",
+      "top": "TbCpuDma",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "COMBDLY",
+        "IMPLICIT",
+        "LATCH",
+        "TIMESCALEMOD",
+        "UNOPTFLAT",
+        "WIDTHEXPAND",
+        "WIDTHTRUNC",
+        "EOFNEWLINE",
+        "UNUSEDSIGNAL",
+        "UNUSEDPARAM",
+        "DECLFILENAME",
+        "BLKSEQ",
+        "PROCASSINIT",
+        "PINCONNECTEMPTY"
+      ],
+      "parameters": {
+        "DmaImage": "workspace/application/firmware/Dma.hex"
+      }
+    },
+    "CpuIrq": {
+      "source": "tools/verify/system/application/TbCpuIrq.sv",
+      "top": "TbCpuIrq",
+      "group": "Cpu",
+      "level": "system",
+      "pass_markers": [
+        "PASS",
+        "passed"
+      ],
+      "warnings": [
+        "COMBDLY",
+        "IMPLICIT",
+        "LATCH",
+        "TIMESCALEMOD",
+        "UNOPTFLAT",
+        "WIDTHEXPAND",
+        "WIDTHTRUNC",
+        "EOFNEWLINE",
+        "UNUSEDSIGNAL",
+        "UNUSEDPARAM",
+        "DECLFILENAME",
+        "BLKSEQ",
+        "PROCASSINIT",
+        "PINCONNECTEMPTY"
+      ],
+      "parameters": {
+        "IrqImage": "workspace/application/firmware/Irq.hex"
+      }
+    },
+    "FirUnit": {
+      "source": "tools/verify/unit/application/TbFirUnit.sv",
+      "top": "TbFirUnit",
+      "group": "FirUnit",
+      "level": "unit",
+      "pass_markers": [
+        "PASS FIR_"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET",
+        "DECLFILENAME"
+      ]
+    },
+    "FirSum": {
+      "source": "tools/verify/unit/application/TbFirSum.sv",
+      "top": "TbFirSum",
+      "group": "FirSum",
+      "level": "unit",
+      "pass_markers": [
+        "PASS FIR_"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET",
+        "DECLFILENAME"
+      ]
+    },
+    "FirQuantize": {
+      "source": "tools/verify/unit/application/TbFirQuantize.sv",
+      "top": "TbFirQuantize",
+      "group": "FirQuantize",
+      "level": "unit",
+      "pass_markers": [
+        "PASS FIR_"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET",
+        "DECLFILENAME"
+      ]
+    },
+    "FirManual": {
+      "source": "tools/verify/integration/application/TbFirManual.sv",
+      "top": "TbFirManual",
+      "group": "FirManual",
+      "level": "integration",
+      "pass_markers": [
+        "PASS FIR_MANUAL all manual combinations"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET",
+        "DECLFILENAME"
+      ]
+    },
+    "FirMath": {
+      "source": "tools/verify/unit/application/TbFirMath.sv",
+      "top": "TbFirMath",
+      "group": "FirMath",
+      "level": "unit",
+      "pass_markers": [
+        "PASS FIR_MATH"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET",
+        "DECLFILENAME"
+      ]
+    },
+    "FirPool": {
+      "source": "tools/verify/integration/application/TbFirPool.sv",
+      "top": "TbFirPool",
+      "group": "FirPool",
+      "level": "integration",
+      "pass_markers": [
+        "PASS FIR_POOL"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET",
+        "DECLFILENAME"
+      ]
+    },
+    "FirScheduler": {
+      "source": "tools/verify/integration/application/TbFirScheduler.sv",
+      "top": "TbFirScheduler",
+      "group": "FirScheduler",
+      "level": "integration",
+      "pass_markers": [
+        "PASS FIR_SCHEDULER"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET",
+        "DECLFILENAME"
+      ]
+    },
+    "AdcReader": {
+      "source": "tools/verify/unit/application/TbAdcReader.sv",
+      "top": "TbAdcReader",
+      "group": "AdcReader",
+      "level": "unit",
+      "pass_markers": [
+        "PASS "
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET",
+        "DECLFILENAME"
+      ],
+      "includes": [
+        "tools/verify/unit/application/AdcModel.svh"
+      ]
+    },
+    "FrameFifo": {
+      "source": "tools/verify/unit/application/TbFrameFifo.sv",
+      "top": "TbFrameFifo",
+      "group": "FrameFifo",
+      "level": "unit",
+      "pass_markers": [
+        "PASS "
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET",
+        "DECLFILENAME"
+      ]
+    },
+    "UdpTransmitter": {
+      "source": "tools/verify/unit/application/TbUdpTransmitter.sv",
+      "top": "TbUdpTransmitter",
+      "group": "UdpTransmitter",
+      "level": "unit",
+      "pass_markers": [
+        "PASS "
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET",
+        "DECLFILENAME"
+      ],
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/UdpTransmitterPackets.txt"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh"
+      ]
+    },
+    "ApplicationStream": {
+      "source": "tools/verify/integration/application/TbApplicationStream.sv",
+      "top": "TbApplicationStream",
+      "group": "ApplicationStream",
+      "level": "integration",
+      "pass_markers": [
+        "PASS "
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET",
+        "DECLFILENAME"
+      ],
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/ApplicationStreamPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/ApplicationGolden.csv"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/AxiRegisterSignals.svh",
+        "tools/verify/unit/application/AxiRegisterTasks.svh",
+        "tools/verify/unit/application/NetworkInput.svh"
+      ]
+    },
+    "CpuApplication": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/ApplicationTest.hex"
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuApplicationPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuApplicationGolden.csv",
+        "+AcquireMode=0"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS CPU_APPLICATION"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuAcquisition": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/Acquisition.hex"
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuAcquisitionPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuAcquisitionGolden.csv",
+        "+AcquireMode=1"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS CPU_APPLICATION"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "AxiRegisterBus": {
+      "source": "tools/verify/unit/application/TbAxiRegisterBus.sv",
+      "top": "TbAxiRegisterBus",
+      "group": "AxiRegisterBus",
+      "level": "unit",
+      "pass_markers": [
+        "PASS AXI_REGISTER_BUS"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ],
+      "includes": [
+        "tools/verify/unit/application/AxiRegisterSignals.svh",
+        "tools/verify/unit/application/AxiRegisterTasks.svh"
+      ]
+    },
+    "RgmiiTransmitter": {
+      "source": "tools/verify/unit/application/TbRgmiiTransmitter.sv",
+      "top": "TbRgmiiTransmitter",
+      "group": "RgmiiTransmitter",
+      "level": "unit",
+      "pass_markers": [
+        "PASS RGMII_TRANSMITTER"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "NetConsole": {
+      "source": "tools/verify/unit/application/TbNetConsole.sv",
+      "top": "TbNetConsole",
+      "group": "NetConsole",
+      "level": "unit",
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ],
+      "pass_markers": [
+        "PASS NET_CONSOLE"
+      ]
+    },
+    "UdpConsole": {
+      "source": "tools/verify/unit/application/TbUdpTransmitter.sv",
+      "top": "TbUdpTransmitter",
+      "group": "UdpTransmitter",
+      "level": "unit",
+      "pass_markers": [
+        "PASS "
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET",
+        "DECLFILENAME"
+      ],
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/UdpConsolePackets.txt"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh"
+      ],
+      "parameters": {
+        "ConsolePackets": 2
+      }
+    },
+    "CpuBoot": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/BootTest.hex",
+        "BootMode": 1
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuBootPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuBootGolden.csv"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS CPU_APPLICATION"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuBootConsole": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/BootAcquisition.hex",
+        "BootMode": 1
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuBootConsolePackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuBootConsoleGolden.csv",
+        "+AcquireMode=1"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS CPU_APPLICATION"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuBootReject": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/BootInvalid.hex",
+        "BootMode": 1,
+        "RejectBoot": 1
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuBootRejectPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuBootRejectGolden.csv",
+        "+AcquireMode=1"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS BOOT_REJECT"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuSdBoot": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/SdBoot.hex",
+        "BootMode": 1,
+        "SdMode": 1,
+        "SdFault": 0,
+        "SdExpectedError": 0
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuSdBootPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuSdBootGolden.csv",
+        "+AcquireMode=1",
+        "+SdImage={ROOT}/workspace/application/firmware/Card.hex"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS CPU_APPLICATION"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuSdSlot": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/SdBoot.hex",
+        "BootMode": 1,
+        "SdMode": 1,
+        "SdFault": 0,
+        "SdExpectedError": 0
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuSdSlotPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuSdSlotGolden.csv",
+        "+AcquireMode=0",
+        "+SdImage={ROOT}/workspace/application/firmware/CardSlot.hex"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS CPU_APPLICATION"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuSdNoCard": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/SdBoot.hex",
+        "BootMode": 1,
+        "SdMode": 1,
+        "SdFault": 1,
+        "SdExpectedError": 2
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuSdNoCardPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuSdNoCardGolden.csv",
+        "+AcquireMode=1",
+        "+SdImage={ROOT}/workspace/application/firmware/Card.hex"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS SD_BOOT_REJECT"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuSdOcr": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/SdBoot.hex",
+        "BootMode": 1,
+        "SdMode": 1,
+        "SdFault": 2,
+        "SdExpectedError": 2
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuSdOcrPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuSdOcrGolden.csv",
+        "+AcquireMode=1",
+        "+SdImage={ROOT}/workspace/application/firmware/Card.hex"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS SD_BOOT_REJECT"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuSdToken": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/SdBoot.hex",
+        "BootMode": 1,
+        "SdMode": 1,
+        "SdFault": 3,
+        "SdExpectedError": 3
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuSdTokenPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuSdTokenGolden.csv",
+        "+AcquireMode=1",
+        "+SdImage={ROOT}/workspace/application/firmware/Card.hex"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS SD_BOOT_REJECT"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuSdTransferCrc": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/SdBoot.hex",
+        "BootMode": 1,
+        "SdMode": 1,
+        "SdFault": 4,
+        "SdExpectedError": 3
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuSdTransferCrcPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuSdTransferCrcGolden.csv",
+        "+AcquireMode=1",
+        "+SdImage={ROOT}/workspace/application/firmware/Card.hex"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS SD_BOOT_REJECT"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuSdHeaderCrc": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/SdBoot.hex",
+        "BootMode": 1,
+        "SdMode": 1,
+        "SdFault": 0,
+        "SdExpectedError": 3
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuSdHeaderCrcPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuSdHeaderCrcGolden.csv",
+        "+AcquireMode=1",
+        "+SdImage={ROOT}/workspace/application/firmware/CardHeaderBad.hex"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS SD_BOOT_REJECT"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuSdImageCrc": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/SdBoot.hex",
+        "BootMode": 1,
+        "SdMode": 1,
+        "SdFault": 0,
+        "SdExpectedError": 6
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuSdImageCrcPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuSdImageCrcGolden.csv",
+        "+AcquireMode=1",
+        "+SdImage={ROOT}/workspace/application/firmware/CardImageBad.hex"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS SD_BOOT_REJECT"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuSdEntry": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/SdBoot.hex",
+        "BootMode": 1,
+        "SdMode": 1,
+        "SdFault": 0,
+        "SdExpectedError": 7
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuSdEntryPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuSdEntryGolden.csv",
+        "+AcquireMode=1",
+        "+SdImage={ROOT}/workspace/application/firmware/CardEntryBad.hex"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS SD_BOOT_REJECT"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuSdWait": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/SdBoot.hex",
+        "BootMode": 1,
+        "SdMode": 1,
+        "SdFault": 5,
+        "SdExpectedError": 3
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuSdWaitPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuSdWaitGolden.csv",
+        "+AcquireMode=1",
+        "+SdImage={ROOT}/workspace/application/firmware/Card.hex"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS SD_BOOT_REJECT"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "SdSpi": {
+      "source": "tools/verify/unit/application/TbSdSpi.sv",
+      "top": "TbSdSpi",
+      "group": "SdSpi",
+      "level": "unit",
+      "pass_markers": [
+        "PASS SD_SPI"
+      ],
+      "warnings": [
+        "BLKSEQ"
+      ]
+    },
+    "AppProgramMemory": {
+      "source": "tools/verify/unit/application/TbAppProgramMemory.sv",
+      "top": "TbAppProgramMemory",
+      "group": "AppProgramMemory",
+      "level": "unit",
+      "pass_markers": [
+        "PASS APP_PROGRAM_MEMORY"
+      ],
+      "warnings": [
+        "BLKSEQ"
+      ]
+    },
+    "CpuSdRestart": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/SdBoot.hex",
+        "BootMode": 1,
+        "SdMode": 1,
+        "SdFault": 0,
+        "SdExpectedError": 0,
+        "SdRestart": 1
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuSdRestartPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuSdRestartGolden.csv",
+        "+AcquireMode=0",
+        "+SdImage={ROOT}/workspace/application/firmware/CardSlot.hex"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS CPU_APPLICATION"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuSdLocation": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/SdBoot.hex",
+        "BootMode": 1,
+        "SdMode": 1,
+        "SdFault": 0,
+        "SdExpectedError": 4
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuSdLocationPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuSdLocationGolden.csv",
+        "+AcquireMode=1",
+        "+SdImage={ROOT}/workspace/application/firmware/CardLocationBad.hex"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS SD_BOOT_REJECT"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuSdReadError": {
+      "source": "tools/verify/system/application/TbCpuApplication.sv",
+      "top": "TbCpuApplication",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "ProgramImage": "workspace/application/firmware/SdBoot.hex",
+        "BootMode": 1,
+        "SdMode": 1,
+        "SdFault": 6,
+        "SdExpectedError": 5
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuSdReadErrorPackets.txt",
+        "+GoldenFile={ROOT}/workspace/application/logs/CpuSdReadErrorGolden.csv",
+        "+AcquireMode=1",
+        "+SdImage={ROOT}/workspace/application/firmware/Card.hex"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS SD_BOOT_REJECT"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "NetCommand": {
+      "source": "tools/verify/unit/application/TbNetCommand.sv",
+      "top": "TbNetCommand",
+      "group": "NetCommand",
+      "level": "unit",
+      "pass_markers": [
+        "PASS NET_COMMAND"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkInput.svh"
+      ]
+    },
+    "RgmiiReceiver": {
+      "source": "tools/verify/unit/application/TbRgmiiReceiver.sv",
+      "top": "TbRgmiiReceiver",
+      "group": "RgmiiReceiver",
+      "level": "unit",
+      "pass_markers": [
+        "PASS RGMII_RECEIVER"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuConsole": {
+      "source": "tools/verify/system/application/TbCpuConsole.sv",
+      "top": "TbCpuConsole",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "SdMode": 0
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuConsolePackets.txt",
+        "+SdImage={ROOT}/workspace/application/firmware/CardControl.hex"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkInput.svh",
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS CPU_CONSOLE"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "CpuSdConsole": {
+      "source": "tools/verify/system/application/TbCpuConsole.sv",
+      "top": "TbCpuConsole",
+      "group": "Cpu",
+      "level": "system",
+      "parameters": {
+        "SdMode": 1
+      },
+      "arguments": [
+        "+CaptureFile={ROOT}/workspace/application/logs/CpuSdConsolePackets.txt",
+        "+SdImage={ROOT}/workspace/application/firmware/CardControl.hex"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkInput.svh",
+        "tools/verify/unit/application/NetworkCapture.svh",
+        "tools/verify/unit/application/AdcModel.svh",
+        "tools/verify/unit/application/SdCardModel.svh"
+      ],
+      "pass_markers": [
+        "PASS CPU_CONSOLE"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "NetCommandSlow": {
+      "source": "tools/verify/unit/application/TbNetCommand.sv",
+      "top": "TbNetCommand",
+      "group": "NetCommand",
+      "level": "unit",
+      "pass_markers": [
+        "PASS NET_COMMAND"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ],
+      "includes": [
+        "tools/verify/unit/application/NetworkInput.svh"
+      ],
+      "parameters": {
+        "SlowRx": 1
+      }
+    },
+    "FirMemory": {
+      "source": "tools/verify/unit/application/TbFirMemory.sv",
+      "top": "TbFirMemory",
+      "group": "FirMemory",
+      "level": "unit",
+      "pass_markers": [
+        "PASS FIR_MEMORY"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "FirBuffer": {
+      "source": "tools/verify/unit/application/TbFirBuffer.sv",
+      "top": "TbFirBuffer",
+      "group": "FirBuffer",
+      "level": "unit",
+      "pass_markers": [
+        "PASS FIR_BUFFER"
+      ],
+      "warnings": [
+        "BLKSEQ",
+        "SYNCASYNCNET"
+      ]
+    },
+    "FirSegment": {
+      "source": "tools/verify/unit/application/TbFirSegment.sv",
+      "top": "TbFirSegment",
+      "group": "FirSegment",
+      "level": "unit",
+      "pass_markers": [
+        "PASS FIR_SEGMENT"
+      ],
+      "warnings": [
+        "BLKSEQ"
+      ]
+    }
+  },
+  "Fpga": [
+    "src/application/boot/AppProgramMemory.sv",
+    "src/application/boot/ProgramStore.sv",
+    "src/application/sd/SdSpi.sv",
+    "src/application/adc/AdcReader.sv",
+    "src/application/control/AppRegisters.sv",
+    "src/application/control/AxiRegisterBus.sv",
+    "src/application/network/FrameFifo.sv",
+    "src/application/network/NetworkConfig.sv",
+    "src/application/network/UdpTransmitter.sv",
+    "src/application/network/NetConsole.sv",
+    "src/application/network/UdpReceiver.sv",
+    "src/application/network/NetCommand.sv",
+    "src/application/stream/ApplicationStream.sv",
+    "src/application/fir/FirMath.sv",
+    "src/application/fir/FirMemory.sv",
+    "src/application/fir/FirBuffer.sv",
+    "src/application/fir/FirSegment.sv",
+    "src/application/fir/FirSum.sv",
+    "src/application/fir/FirQuantize.sv",
+    "src/application/fir/FirPool.sv",
+    "src/application/fir/FirScheduler.sv",
+    "src/core/m0_designstart/core/cortexm0ds/cortexm0ds_logic.v",
+    "src/core/AhbAxiBridge.sv",
+    "src/core/CpuMonitor.sv",
+    "src/application/core/CpuSystem.sv",
+    "src/common/ReadyValidFifo.sv",
+    "src/application/dma/DmaTypes.sv",
+    "src/common/DmaBuffer.sv",
+    "src/application/dma/DmaBusMux.sv",
+    "src/application/dma/DmaAxiMaster.sv",
+    "src/application/dma/DmaMemoryPipeline.sv",
+    "src/application/dma/DmaCsrBus.sv",
+    "src/application/dma/DmaController.sv",
+    "src/application/uart/UartTx.sv",
+    "src/application/uart/UartRx.sv",
+    "src/application/uart/Uart.sv",
+    "src/soc/AxiCrossbar.sv",
+    "src/soc/AxiApbBridge.sv",
+    "src/soc/ApbDecoder.sv",
+    "src/soc/AxiRom.sv",
+    "src/soc/AxiSram.sv",
+    "src/soc/AxiErrorSlave.sv",
+    "src/application/soc/SocSystem.sv",
+    "src/application/network/RgmiiTransmitter.sv",
+    "src/application/fpga/ProgramRom.sv",
+    "src/application/fpga/SramStorage.sv",
+    "src/application/fpga/FpgaApplicationTop.sv",
+    "src/application/network/RgmiiReceiver.sv"
+  ],
+  "FirUnit": [
+    "src/application/fir/FirMath.sv",
+    "src/application/fir/FirUnit.sv"
+  ],
+  "FirSum": [
+    "src/application/fir/FirSum.sv"
+  ],
+  "FirQuantize": [
+    "src/application/fir/FirQuantize.sv"
+  ],
+  "FirManual": [
+    "src/application/fir/FirMath.sv",
+    "src/application/fir/FirUnit.sv",
+    "src/application/fir/FirSum.sv",
+    "src/application/fir/FirQuantize.sv",
+    "src/application/fir/FirManual.sv"
+  ],
+  "FirMath": [
+    "src/application/fir/FirMath.sv"
+  ],
+  "FirPool": [
+    "src/application/fir/FirMath.sv",
+    "src/application/fir/FirMemory.sv",
+    "src/application/fir/FirBuffer.sv",
+    "src/application/fir/FirSegment.sv",
+    "src/application/fir/FirSum.sv",
+    "src/application/fir/FirQuantize.sv",
+    "src/application/fir/FirPool.sv"
+  ],
+  "FirScheduler": [
+    "src/application/fir/FirMath.sv",
+    "src/application/fir/FirMemory.sv",
+    "src/application/fir/FirBuffer.sv",
+    "src/application/fir/FirSegment.sv",
+    "src/application/fir/FirSum.sv",
+    "src/application/fir/FirQuantize.sv",
+    "src/application/fir/FirPool.sv",
+    "src/application/fir/FirScheduler.sv"
+  ],
+  "ApplicationStream": [
+    "src/application/sd/SdSpi.sv",
+    "src/application/adc/AdcReader.sv",
+    "src/application/control/AppRegisters.sv",
+    "src/application/control/AxiRegisterBus.sv",
+    "src/application/network/FrameFifo.sv",
+    "src/application/network/NetworkConfig.sv",
+    "src/application/network/UdpTransmitter.sv",
+    "src/application/network/NetConsole.sv",
+    "src/application/network/UdpReceiver.sv",
+    "src/application/network/NetCommand.sv",
+    "src/application/stream/ApplicationStream.sv",
+    "src/application/fir/FirMath.sv",
+    "src/application/fir/FirMemory.sv",
+    "src/application/fir/FirBuffer.sv",
+    "src/application/fir/FirSegment.sv",
+    "src/application/fir/FirSum.sv",
+    "src/application/fir/FirQuantize.sv",
+    "src/application/fir/FirPool.sv",
+    "src/application/fir/FirScheduler.sv"
+  ],
+  "AdcReader": [
+    "src/application/adc/AdcReader.sv"
+  ],
+  "AxiRegisterBus": [
+    "src/application/control/AxiRegisterBus.sv"
+  ],
+  "AppRegisters": [
+    "src/application/control/AppRegisters.sv"
+  ],
+  "FrameFifo": [
+    "src/application/network/FrameFifo.sv"
+  ],
+  "NetworkConfig": [
+    "src/application/network/NetworkConfig.sv"
+  ],
+  "UdpTransmitter": [
+    "src/application/network/UdpTransmitter.sv"
+  ],
+  "RgmiiTransmitter": [
+    "src/application/network/RgmiiTransmitter.sv"
+  ],
+  "NetConsole": [
+    "src/application/network/NetConsole.sv"
+  ],
+  "SdSpi": [
+    "src/application/sd/SdSpi.sv"
+  ],
+  "ProgramStore": [
+    "src/application/boot/ProgramStore.sv"
+  ],
+  "AppProgramMemory": [
+    "src/application/boot/ProgramStore.sv",
+    "src/application/boot/AppProgramMemory.sv"
+  ],
+  "UdpReceiver": [
+    "src/application/network/UdpReceiver.sv"
+  ],
+  "NetCommand": [
+    "src/application/network/FrameFifo.sv",
+    "src/application/network/UdpReceiver.sv",
+    "src/application/network/NetCommand.sv"
+  ],
+  "RgmiiReceiver": [
+    "src/application/network/RgmiiReceiver.sv"
+  ],
+  "FirMemory": [
+    "src/application/fir/FirMemory.sv"
+  ],
+  "FirBuffer": [
+    "src/application/fir/FirMemory.sv",
+    "src/application/fir/FirBuffer.sv"
+  ],
+  "FirSegment": [
+    "src/application/fir/FirMath.sv",
+    "src/application/fir/FirSegment.sv"
+  ]
+}

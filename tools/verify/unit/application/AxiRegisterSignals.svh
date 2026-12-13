@@ -1,0 +1,25 @@
+// AXI master signals for the application register tests.
+    logic SAwValid = 0;
+    logic SAwReady;
+    logic [31:0] SAwAddr = 0;
+    logic [2:0] SAwSize = 0;
+    logic [1:0] SAwBurst = 0;
+    logic [7:0] SAwLen = 0;
+    logic SWValid = 0;
+    logic SWReady;
+    logic [31:0] SWData = 0;
+    logic SWLast = 0;
+    logic SBValid;
+    logic SBReady = 0;
+    logic [1:0] SBResp;
+    logic SArValid = 0;
+    logic SArReady;
+    logic [31:0] SArAddr = 0;
+    logic [2:0] SArSize = 0;
+    logic [1:0] SArBurst = 0;
+    logic [7:0] SArLen = 0;
+    logic SRValid;
+    logic SRReady = 0;
+    logic [31:0] SRData;
+    logic [1:0] SRResp;
+    logic SRLast;
