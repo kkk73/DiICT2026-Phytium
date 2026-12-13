@@ -1,3 +1,0 @@
-square 12345 3 96
-filter avg9
-start

@@ -53,7 +53,7 @@ $(OUT_DIR)/%-word.mem: $(OUT_DIR)/%.bin
 
 check: $(foreach Name,$(CHECK_IMAGES),$(OUT_DIR)/$(Name).bin)
 	@set -e; for Name in $(CHECK_IMAGES); do \
-		CROSS_COMPILE="$(CROSS_COMPILE)" $(PROJECT_ROOT)/tools/performance/check_cm0_image.sh \
+		CROSS_COMPILE="$(CROSS_COMPILE)" $(PROJECT_ROOT)/tools/application/check_cm0_image.sh \
 		"$(OUT_DIR)/$$Name.elf" "$(OUT_DIR)/$$Name.bin"; done
 	@PYTHONDONTWRITEBYTECODE=1 $(PYTHON) "$(PROJECT_ROOT)/tools/application/CheckFirmware.py" \
 		--cross-compile "$(CROSS_COMPILE)" $(foreach Name,$(CHECK_IMAGES),"$(OUT_DIR)/$(Name).elf")

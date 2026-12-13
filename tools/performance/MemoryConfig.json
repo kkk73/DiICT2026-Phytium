@@ -1,9 +1,0 @@
-{
-  "BaseAddr": "0x60000000",
-  "DataBytes": 16384,
-  "CpuClockHz": 72000000,
-  "DataClockHz": 112500000,
-  "DmaDataBits": 128,
-  "FirLanes": 3,
-  "FirLatency": 12
-}

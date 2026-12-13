@@ -1,5 +1,5 @@
 # Compare the live application DMA with an explicit source snapshot.
-source [file join [file dirname [info script]] ../performance/Common.tcl]
+source [file join [file dirname [info script]] Common.tcl]
 set ProjectRoot $RootDir
 set OutputRoot [file join $ProjectRoot workspace application]
 if {[llength $argv] > 2} { error "usage: SynthDma.tcl ?SourceRoot? ?RunName?" }

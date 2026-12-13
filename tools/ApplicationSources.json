@@ -181,7 +181,7 @@
       ]
     },
     "Fifo": {
-      "source": "tools/verify/unit/performance/TbRvFifo.sv",
+      "source": "tools/verify/unit/common/TbRvFifo.sv",
       "top": "TbRvFifo",
       "group": "Fifo",
       "level": "unit",
@@ -192,7 +192,7 @@
       "warnings": []
     },
     "Buffer": {
-      "source": "tools/verify/unit/performance/TbDmaRam.sv",
+      "source": "tools/verify/unit/common/TbDmaRam.sv",
       "top": "TbDmaRam",
       "group": "Buffer",
       "level": "unit",
@@ -203,7 +203,7 @@
       "warnings": []
     },
     "Crossbar": {
-      "source": "tools/verify/unit/performance/TbAxi2x8.sv",
+      "source": "tools/verify/unit/common/TbAxi2x8.sv",
       "top": "TbAxi2x8",
       "group": "Crossbar",
       "level": "unit",
@@ -214,7 +214,7 @@
       "warnings": []
     },
     "ApbBridge": {
-      "source": "tools/verify/unit/performance/TbApbBridge.sv",
+      "source": "tools/verify/unit/common/TbApbBridge.sv",
       "top": "TbApbBridge",
       "group": "ApbBridge",
       "level": "unit",
@@ -225,7 +225,7 @@
       "warnings": []
     },
     "ApbDecoder": {
-      "source": "tools/verify/unit/performance/TbApbSlot.sv",
+      "source": "tools/verify/unit/common/TbApbSlot.sv",
       "top": "TbApbSlot",
       "group": "ApbDecoder",
       "level": "unit",
@@ -236,7 +236,7 @@
       "warnings": []
     },
     "Sram": {
-      "source": "tools/verify/unit/performance/TbAxiSram.sv",
+      "source": "tools/verify/unit/common/TbAxiSram.sv",
       "top": "TbAxiSram",
       "group": "Sram",
       "level": "unit",
@@ -247,7 +247,7 @@
       "warnings": []
     },
     "ErrorSlave": {
-      "source": "tools/verify/unit/performance/TbAxiSlave.sv",
+      "source": "tools/verify/unit/common/TbAxiSlave.sv",
       "top": "TbAxiSlave",
       "group": "ErrorSlave",
       "level": "unit",
@@ -258,7 +258,7 @@
       "warnings": []
     },
     "AhbBridge": {
-      "source": "tools/verify/unit/performance/TbAhbAxi.sv",
+      "source": "tools/verify/unit/common/TbAhbAxi.sv",
       "top": "TbAhbAxi",
       "group": "AhbBridge",
       "level": "unit",
@@ -275,7 +275,7 @@
       ]
     },
     "CpuMonitor": {
-      "source": "tools/verify/unit/performance/TbBusMonitor.sv",
+      "source": "tools/verify/unit/common/TbBusMonitor.sv",
       "top": "TbBusMonitor",
       "group": "CpuMonitor",
       "level": "unit",
@@ -289,7 +289,7 @@
       ]
     },
     "Uart": {
-      "source": "tools/verify/unit/performance/TbApbUart.sv",
+      "source": "tools/verify/unit/common/TbApbUart.sv",
       "top": "TbApbUart",
       "group": "Uart",
       "level": "unit",

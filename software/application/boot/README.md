@@ -1,6 +1,6 @@
 # App Bootloader
 
-默认App FPGA从SD卡加载应用；原ROM校验启动保留作对照。两者共用`BootVectors.S`，不修改指定M0内部RTL。性能版不使用这套SD流程。
+默认App FPGA从SD卡加载应用；原ROM校验启动保留作对照。两者共用`BootVectors.S`，不修改指定M0内部RTL。
 
 ## SD启动
 
@@ -45,7 +45,7 @@ FPGA bit只初始化Boot，不预装SD应用。因此卡缺失时，不能靠旧
 
 目录头和默认槽、长度及地址均验证通过后，才能写应用区。最终SP必须在0x20000008～0x20003ff0且8-byte对齐；Reset入口必须为Thumb地址，落在当前应用向量表之后及镜像长度以内。CRC不提供签名认证。
 
-默认卡包含Capture和Test两个独立应用，镜像262656 bytes。更换默认程序或重新编译应用后只需重写卡；改Boot或RTL才需要重做bit。写卡、烧录及错误编号详见[首次SD测试说明](../../../tools/verify/reports/app-sd-boot/README.md)。
+默认卡包含Capture和Test两个独立应用，镜像262656 bytes。更换默认程序或重新编译应用后只需重写卡；改Boot或RTL才需要重做bit。
 
 ## 中断与原ROM模式
 
@@ -72,4 +72,4 @@ make application-bit
 
 ## 交互控制应用
 
-本次ControlSd.img默认运行ConsoleApp（槽0），另外保存自动采集Capture（槽1）和原软件测试Test（槽2）。启动程序与SDM1格式不变；新应用约7 KiB，仍在原12 KiB应用区内。控制版需要新RX硬件bit，启动后等待ACQ:START。下载文件与步骤见[app-control](../../../tools/verify/reports/app-control/README.md)，命令见[console/README.md](../console/README.md)。旧BootSd.img仍用于原Capture/Test两槽回归，不与ControlSd.img混写。
+本次ControlSd.img默认运行ConsoleApp（槽0），另外保存自动采集Capture（槽1）和原软件测试Test（槽2）。启动程序与SDM1格式不变；新应用约7 KiB，仍在原12 KiB应用区内。控制版需要新RX硬件bit，启动后等待ACQ:START。下载步骤见[FPGA 说明](../../../tools/fpga/application/README.md)，命令见[console/README.md](../console/README.md)。旧BootSd.img仍用于原Capture/Test两槽回归，不与ControlSd.img混写。

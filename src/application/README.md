@@ -37,7 +37,7 @@ flowchart LR
 | `uart/` | 自研 APB UART，用于启动信息和后续软件控制 |
 | [`fpga/FpgaApplicationTop.sv`](../../tools/fpga/application/README.md) | 50 MHz 输入，72 MHz SoC、125 MHz 网口、双沿管脚、系统及 CPU 单独复位 |
 
-共用 FIFO、AHB→AXI、crossbar、AXI→APB 和存储模块继续复用 `src/common/`、`src/core/`、`src/soc/`。指定 CPU 包原样保留。采集与网络输出不依赖SPI；仅SD启动使用SPI。本版不包含DAC、DDR、ARP或Zephyr；新增UDP8081控制接收。性能版和功能版存在同名模块，必须按各自源文件清单编译。
+共用 FIFO、AHB→AXI、crossbar、AXI→APB 和存储模块继续复用 `src/common/`、`src/core/`、`src/soc/`。CPU 包由用户提供。采集与网络输出不依赖SPI；仅SD启动使用SPI。本版不包含DAC、DDR、ARP或Zephyr；新增UDP8081控制接收。工程使用 tools/ApplicationSources.json 指定模块。
 
 ## 启动与停止
 
@@ -57,10 +57,4 @@ make application-timing      # 片内setup/hold、布线和Gray位间偏差检�
 python3 tools/application/ReceiveSamples.py --frames 1000 --output Samples.csv
 ```
 
-电脑接收程序只访问 UDP8080，不访问 FPGA 配置或 JTAG。当前时序、资源和下载文件见[fir-order82](../../tools/verify/reports/fir-order82/README.md)，原自动采集SD版及早期报告保留历史。选定报告保存后执行 `make clean`，构建可由脚本重建。
-
-本版已移除DMA和采集性能计数器、统计使能参数及对应软件字段。吞吐和延迟仍由Testbench检查，性能版负责硬件性能统计。Sent、采样组号、描述符完成状态和CPU启动/总线错误观察属于功能所需，继续保留。此前控制SD版资源保存在app-control/，不作为当前缓冲架构的资源。
-
-FPGA先加载bit，M0再从SD装入应用；烧录、ControlSd.img写卡和验证见[控制版说明](../../tools/verify/reports/app-control/README.md)。原ROM源码和测试继续保留，旧bit已清理，需要时选择ROM模式重建。
-
-当前App主线使用同步存储和预取，目标八路各200 ksample/s；新测整组261拍，旧21拍属于此前结构。当前bit及布线结果见[FIR资源优化](../../tools/verify/reports/AppFirSmall.md)。单套逻辑同时用于FPGA BRAM验证与后端SRAM适配。
+电脑通过 UDP 8080 接收采样和日志，通过 UDP 8081 配置系统。详见[控制协议](../../tools/application/ControlProtocol.md)。

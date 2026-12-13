@@ -14,19 +14,19 @@ Root = Path(__file__).resolve().parents[1]
 
 def CheckStructure():
     Directories = (
-        "src/common", "src/core", "src/soc", "src/performance", "src/application",
-        "software/performance", "software/application", "tools/fpga",
+        "src/common", "src/core", "src/soc", "src/application",
+        "software/application", "tools/fpga",
         "tools/verify/unit", "tools/verify/integration", "tools/verify/system",
     )
     Files = (
         "Makefile", "README.md", "THIRD_PARTY_NOTICES.md",
-        "tools/PerformanceSources.json", "tools/ApplicationSources.json",
+        "tools/ApplicationSources.json",
     )
     Missing = [Name for Name in Directories if not (Root / Name).is_dir()]
     Missing += [Name for Name in Files if not (Root / Name).is_file()]
     if Missing:
         raise ValueError("Missing project paths: " + ", ".join(Missing))
-    print("STRUCTURE PASS: application and performance sources present")
+    print("STRUCTURE PASS: application sources present")
 
 
 def Configure(Arguments):

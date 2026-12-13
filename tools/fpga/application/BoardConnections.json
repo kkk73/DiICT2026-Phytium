@@ -180,7 +180,6 @@
         "BootFormat": "SDM1 raw sectors, 1..4 applications",
         "BootApplicationAddress": "0x1000",
         "BootApplicationMaxBytes": 12288,
-        "BoardTestScope": "2026-11-15 user confirms SD boot, live waveform after RESET and network text logs; no quantitative board measurement",
-        "BoardTestEvidence": "tools/verify/reports/app-sd-boot/BoardTest.json"
+        "BoardTestScope": "2026-11-15 user confirms SD boot, live waveform after RESET and network text logs; no quantitative board measurement"
     }
 }

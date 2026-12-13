@@ -1,6 +1,6 @@
 # 功能版裸机软件
 
-M0固件和应用驱动单独构建，不依赖性能版镜像。`make application-firmware` 生成并检查13个ELF镜像：Base、Uart、Dma、Irq、Base72、Acquisition、ApplicationTest。另有Boot、AcquisitionApp、BootTestApp三个ELF；另有SdBoot、SdAcquisitionApp及本次ConsoleApp；默认板级使用SdBoot启动程序，从SD读取应用。BootAcquisition保留作ROM对照。输出位于 `workspace/application/firmware/`。
+M0固件和应用驱动单独构建。`make application-firmware` 生成并检查13个ELF镜像：Base、Uart、Dma、Irq、Base72、Acquisition、ApplicationTest。另有Boot、AcquisitionApp、BootTestApp三个ELF；另有SdBoot、SdAcquisitionApp及本次ConsoleApp；默认板级使用SdBoot启动程序，从SD读取应用。BootAcquisition保留作ROM对照。输出位于 `workspace/application/firmware/`。
 
 | 程序 | 作用 |
 | --- | --- |
@@ -34,4 +34,4 @@ App固件不再依赖性能计数器。ApplicationTest用软件IRQ回调的完�
 
 网口日志与Bootloader见[boot/README.md](boot/README.md)。默认板级镜像为SdBoot-word.mem，自动采集卡为BootSd.img，交互控制卡为ControlSd.img；BootAcquisition-word.mem保留作ROM启动对照；Acquisition仍保留作不带Boot的前仿对照。NetConsole是可供M0写入的MMIO外设，日志共用UDP8080，不需要另接串口线。新增ConsoleApp通过网口配置和测试，使用本次带RX硬件的bit及ControlSd.img。ControlSd.img默认Control0，Capture1，Test2；BootSd.img保留旧Capture/Test两个槽，便于原SD回归。
 
-App硬件已改为共享同步样本缓冲和系数预取，软件接口和ControlSd.img保持兼容；注入样本仍须等待AppStatus[5]清零。新bit见[app-fir-small](../../tools/verify/reports/app-fir-small/README.md)。
+App硬件已改为共享同步样本缓冲和系数预取，软件接口和ControlSd.img保持兼容；注入样本仍须等待AppStatus[5]清零。

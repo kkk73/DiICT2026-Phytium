@@ -39,7 +39,7 @@
 
 删除 `DmaFirPipeline.sv`、`DmaPipeMonitor.sv`，以及控制器中的旧 FIR 端口、两输入/两输出 bank、FIR 清历史控制、相关状态、21 个专用统计和寄存器选择。SoC 和 C 驱动同步移除连接和旧定义。
 
-保留内存双缓冲、UART、六通道、描述符、链式/循环/停止、完成/错误中断。描述符完成状态保留，吞吐/周期等性能统计已移除，由performance版负责。性能版 DMA v2 未修改。后续已将新FIR通过独立AXI配置接口接入CPU，ADC→FIR→UDP仍不使用DMA。
+保留内存双缓冲、UART、六通道、描述符、链式/循环/停止、完成/错误中断。描述符完成状态保留，吞吐/周期等性能统计已移除。后续已将新FIR通过独立AXI配置接口接入CPU，ADC→FIR→UDP仍不使用DMA。
 
 ## 验证与资源
 
@@ -50,4 +50,4 @@ make application-timing
 
 当前功能版32项RTL测试（21模块、5无CPU集成、6真实M0+C系统）、8项主机检查和7个固件镜像。DMA测试覆盖尾包、六通道并发、UART双向、链式/循环/停止、保留配置拒绝、错误收尾和恢复；搬运后旧统计地址仍需读零。测试模型可以观察总线握手，但这部分不综合到FPGA。
 
-此前裁剪阶段的独立综合5436 LUT、2360 FF、0.5 BRAM包含统计，记录见 [AppDmaTrim.md](../../../tools/verify/reports/AppDmaTrim.md)；时序处理阶段结果见 [ApplicationTiming.md](../../../tools/verify/reports/ApplicationTiming.md)。这些是对应阶段的历史结果，当前不带统计的整机资源需以本轮新报告为准。
+这些是对应阶段的历史结果，当前不带统计的整机资源需以本轮新报告为准。

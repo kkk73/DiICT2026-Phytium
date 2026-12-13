@@ -1,8 +1,6 @@
-# Shared helpers; performance is the default source list and output root.
-# Application scripts explicitly select their own manifest and output root.
 set ScriptDir [file normalize [file dirname [info script]]]
 set RootDir [file normalize [file join $ScriptDir ../../..]]
-set OutputRoot [file join $RootDir workspace performance]
+set OutputRoot [file join $RootDir workspace application]
 set PartName xc7a100tfgg484-2L
 
 proc CheckOutputPath {Directory {Section ""}} {
@@ -17,7 +15,7 @@ proc CheckOutputPath {Directory {Section ""}} {
 
 proc LoadSourceGroup {Group {Manifest ""}} {
     global RootDir
-    if {$Manifest eq ""} { set Manifest [file join $RootDir tools PerformanceSources.json] }
+    if {$Manifest eq ""} { set Manifest [file join $RootDir tools ApplicationSources.json] }
     set Input [open $Manifest r]
     set Text [read $Input]
     close $Input

@@ -1,3 +1,0 @@
-square 12000 8 82
-filter avg9
-start

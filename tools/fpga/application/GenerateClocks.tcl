@@ -1,5 +1,5 @@
 # 两个独立 Clock Wizard：CPU/SoC 72 MHz，网口 125 MHz 和转发时钟。
-source [file join [file dirname [info script]] ../performance/Common.tcl]
+source [file join [file dirname [info script]] Common.tcl]
 set OutputRoot [file join $RootDir workspace application]
 set Directory [CheckOutputPath [file join $OutputRoot ip clocks]]
 # IP目录是生成物；先删除旧版本，避免create_ip沿用少时钟输出的配置。

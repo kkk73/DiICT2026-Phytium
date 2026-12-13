@@ -1,5 +1,5 @@
 # 完整采集顶层综合；ADC与网口引脚已连接，板级时序需另行检查。
-source [file join [file dirname [info script]] ../performance/Common.tcl]
+source [file join [file dirname [info script]] Common.tcl]
 set OutputRoot [file join $RootDir workspace application]
 set Directory [CheckOutputPath [file join $OutputRoot fpga acquisition]]
 set BootMode sd
@@ -22,7 +22,7 @@ ImportGeneratedIps [list [file join $IpRoot soc_clk_wiz soc_clk_wiz.xci] \
                         [file join $IpRoot NetworkClock NetworkClock.xci]]
 set_property verilog_define {DIICT_FPGA_XILINX} [current_fileset]
 ReadSources [LoadSourceGroup Fpga [file join $RootDir tools ApplicationSources.json]] $Directory
-read_xdc [file join $RootDir tools fpga performance Board.xdc]
+read_xdc [file join $RootDir tools fpga application Board.xdc]
 read_xdc [file join $RootDir tools fpga application EthernetPins.xdc]
 read_xdc [file join $RootDir tools fpga application AdcPins.xdc]
 read_xdc [file join $RootDir tools fpga application SdPins.xdc]

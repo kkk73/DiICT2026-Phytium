@@ -1,5 +1,5 @@
 # Standalone FIR or scheduler, not a complete CPU/ADC/network system.
-source [file join [file dirname [info script]] ../performance/Common.tcl]
+source [file join [file dirname [info script]] Common.tcl]
 set OutputRoot [file join $RootDir workspace application]
 set FirTop FirManual
 if {[info exists ::env(DIICT_FIR_TOP)]} { set FirTop $::env(DIICT_FIR_TOP) }

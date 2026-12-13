@@ -4,7 +4,7 @@
 
 新版ReceiveSamples.py把文字打印到stderr、样本保存到CSV；Windows程序按提示词新增LOG1分流后才能显示网口日志。
 
-`PackSd.py`用于生成和检查SDM1启动卡镜像，支持最多4个程序及默认编号选择；不使用FAT。构建默认镜像执行`make application-firmware`。正式首次测试文件和Etcher操作步骤见[SD启动](../verify/reports/app-sd-boot/README.md)。
+`PackSd.py`用于生成和检查SDM1启动卡镜像，支持最多4个程序及默认编号选择；不使用FAT。构建默认镜像执行`make application-firmware`。
 
 ## 配置和测试
 

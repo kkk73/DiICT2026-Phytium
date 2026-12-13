@@ -10,7 +10,7 @@ from pathlib import Path
 
 Root = Path(__file__).resolve().parents[1]
 # Use the existing compiler/test runner, with a separate manifest and workspace.
-Spec = importlib.util.spec_from_file_location('DiictBuildBackend', Root / 'tools/Performance.py')
+Spec = importlib.util.spec_from_file_location('DiictBuildBackend', Root / 'tools/Build.py')
 Backend = importlib.util.module_from_spec(Spec)
 sys.dont_write_bytecode = True
 Spec.loader.exec_module(Backend)
@@ -227,7 +227,7 @@ def Main():
                             'Lint-' + Name, ShowOutput=False)
                 Backend.Test(Name)
         elif Arguments.action == 'lint':
-            Backend.Lint(CheckCpuCdc=False)
+            Backend.Lint()
             NoCounters()
         elif Arguments.action == 'firmware':
             Backend.Run(['make', '--no-print-directory', '-C', str(Root / 'software/application'),

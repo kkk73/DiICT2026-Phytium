@@ -4,7 +4,7 @@ set -euo pipefail
 ScriptDir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 RootDir="$(cd -- "$ScriptDir/../../.." && pwd)"
 if [[ $# -lt 1 || $# -gt 3 ]]; then
-    printf 'Usage: bash RunFlash.sh application|performance [prepare|program] [ServerUrl]\n' >&2
+    printf 'Usage: bash RunFlash.sh application [prepare|program] [ServerUrl]\n' >&2
     exit 2
 fi
 Profile="$1"
@@ -14,9 +14,6 @@ case "$Profile" in
     application)
         BitFile="$RootDir/workspace/application/fpga/timing/Application.bit"
         ImageName=Application ;;
-    performance)
-        BitFile="$RootDir/workspace/performance/fpga/bram/fpga_bram.bit"
-        ImageName=Performance ;;
     *) printf 'Unknown profile: %s\n' "$Profile" >&2; exit 2 ;;
 esac
 case "$Action" in

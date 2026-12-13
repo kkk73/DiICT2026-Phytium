@@ -12,7 +12,7 @@
 | FirConfig.c | 当前/待提交配置、通道组合、Q1.15系数、停机排空、提交、清历史和启动 |
 | SelfTest.c | 专用SRAM缓冲检查、DMA复制、软件注入与FIR逐点比较 |
 
-没有动态分配、操作系统线程或运行时文件系统。程序、栈和数据仍使用原来的程序BRAM与SRAM。硬件性能计数器仍只在performance版。
+没有动态分配、操作系统线程或运行时文件系统。程序、栈和数据仍使用原来的程序BRAM与SRAM。
 
 ## 先跑一次
 
@@ -124,4 +124,4 @@ python3 tools/application/ControlClient.py --coeff MyFilter.csv --channel 0 --se
 
 `ADC:STAT?`返回三个十进制数：当前错误、最近错误、恢复次数。例如`0,4,1`表示错误4已经清除并成功恢复一次。恢复不清FIR系数或历史，也不重启M0与网络，但会产生采样间断。现有RTL若持续判错，每组都可能被丢弃；C恢复不能绕过硬件校验，恢复次数不能代替采样数据正确性的验证。
 
-采样期间CPU轮询状态以缩短恢复等待，停止后继续使用WFI。通信包和端口不变，GUI可沿用现有协议。把[更新的ControlSd.img](../../../tools/verify/reports/app-adc-recovery/ControlSd.img)写SD卡后重启M0，`*IDN?`应返回版本2.1；现有82抽头bit及Flash配置保留。前仿过程和证据见[软件恢复测试](../../../tools/verify/reports/app-adc-recovery/README.md)。
+采样期间CPU轮询状态以缩短恢复等待，停止后继续使用WFI。通信包和端口不变，GUI可沿用现有协议。把生成的 `workspace/application/firmware/ControlSd.img`写SD卡后重启M0，`*IDN?`应返回版本2.1；现有82抽头bit及Flash配置保留。

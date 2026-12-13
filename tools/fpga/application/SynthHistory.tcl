@@ -1,5 +1,5 @@
 # Isolated storage packing experiment; not a modified FIR implementation.
-source [file join [file dirname [info script]] ../performance/Common.tcl]
+source [file join [file dirname [info script]] Common.tcl]
 set OutputRoot [file join $RootDir workspace application]
 foreach Mode {0 1} Name {distributed block} {
     set Directory [CheckOutputPath [file join $OutputRoot history_synth $Name]]

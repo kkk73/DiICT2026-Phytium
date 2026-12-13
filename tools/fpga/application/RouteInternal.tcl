@@ -4,7 +4,7 @@ if {[llength $argv] > 1 || ([llength $argv] == 1 && [lindex $argv 0] ne "bit")} 
     error "usage: RouteInternal.tcl ?bit?"
 }
 set GenerateBit [expr {[llength $argv] == 1}]
-source [file join [file dirname [info script]] ../performance/Common.tcl]
+source [file join [file dirname [info script]] Common.tcl]
 set OutputRoot [file join $RootDir workspace application]
 set Input [CheckOutputPath [file join $OutputRoot fpga acquisition PostSynth.dcp]]
 set Directory [CheckOutputPath [file join $OutputRoot fpga timing]]
